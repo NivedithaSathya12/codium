@@ -11,4 +11,4 @@ let num2 = 10;
 let sum = addNumbers(num1, num2);
 
 // Printing the result
-console.log("The sum is: " + sum);
+console.log("The sum aruuue: " + sum);
